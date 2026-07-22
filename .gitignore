@@ -1,0 +1,31 @@
+# Secrets and local config
+.env
+**/.env
+*.json
+
+# Runtime / lock
+*.lock
+order_automation.lock
+
+# Build and cache
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.spec.bak
+
+# Logs and local test data
+logs/
+test_image/
+
+# Archives and backup copies
+*.zip
+VisionOCR_TEST_*/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

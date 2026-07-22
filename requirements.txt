@@ -1,0 +1,5 @@
+google-cloud-vision
+google-genai
+openpyxl
+python-dotenv
+pyinstaller
