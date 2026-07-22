@@ -2,6 +2,10 @@
 
 OCR TEXT Verify(송월 OCR Verify)는 특판 주문서 이미지에서 텍스트를 추출하고, AI로 오탈자·날짜·문맥 오류를 검증하는 데스크톱 애플리케이션입니다. 수동 검증 GUI와 네트워크 공유 폴더 자동 검증 파이프라인을 함께 제공합니다.
 
+## 스크린샷
+<img width="1100" height="990" alt="screenshot" src="https://github.com/user-attachments/assets/4e47a869-e74f-43c0-b761-7ae1d3e8917f" />
+
+
 ## 개요
 
 Google Cloud Vision API로 이미지에서 텍스트를 OCR하고, Gemini LLM으로 추출 텍스트만 대상으로 논리 검증을 수행합니다. 자동화 모드에서는 공유 폴더의 당월·익월 주문서를 복사한 뒤 폴더별로 검증하고, 결과를 Excel(`AI검증결과.xlsx`)에 기록합니다.
